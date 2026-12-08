@@ -1,0 +1,19 @@
+fecha,referencia,descripcion,valor
+2026-11-01,REF-1001,Compra en Papeleria Ejemplo,-186500.00
+02/11/2026,REF-1002,  pago de cliente demo uno ,2350000.00
+2026-11-03,REF-1003,Transferencia virtual,-505000.00
+2026-11-04,REF-1004,Compra en Ferreteria Ficticia,-94300.00
+2026-11-05,REF-1005,Retiro cajero centro,-200000.00
+2026-11-05,REF-1005,Retiro cajero centro,-200000.00
+2026-11-06,REF-1006,Pago servicio internet,-119900.00
+2026-11-09,REF-1007,Pago de Cliente Demo Dos,1480000.00
+2026-11-10,REF-1008,Pago nomina,-1750000.00
+2026-11-12,REF-1009,Compra en Supermercado Demo,-76850.00
+2026-11-16,REF-1010,Pago Proveedor Muestra SAS,-640000.00
+2026-11-17,REF-1011,Transferencia recibida,300000.00
+2026-11-18,REF-1012,Compra en Cafeteria Prueba,-18500.00
+2026-11-20,REF-1013,Pago de Cliente Demo Tres,3120000.00
+2026-11-23,REF-1014,Pago arriendo bodega,-140000.00
+2026-11-26,REF-1015,Compra en Tienda Ejemplo,-259400.00
+2026-11-27,REF-1016,Pago servicio energia,-212300.00
+2026-11-19,REF-1099,Pago no reflejado en banco,-420000.00
